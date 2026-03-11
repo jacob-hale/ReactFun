@@ -1,6 +1,7 @@
 {
     "MovieDataSample" : [
         {
+            "MovieId": 1,
             "Category": "Action/Adventure",
             "Title": "Avengers, The",
             "Year": 2012,
@@ -8,6 +9,7 @@
             "Rating": "PG-13"
         },
         {
+            "MovieId": 2,
             "Category": "Comedy",
             "Title": "Nacho Libre",
             "Year": 2006,
