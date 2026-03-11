@@ -1,0 +1,18 @@
+{
+    "MovieDataSample" : [
+        {
+            "Category": "Action/Adventure",
+            "Title": "Avengers, The",
+            "Year": 2012,
+            "Director": "Joss Whedon",
+            "Rating": "PG-13"
+        },
+        {
+            "Category": "Comedy",
+            "Title": "Nacho Libre",
+            "Year": 2006,
+            "Director": "Jared Hess",
+            "Rating": "PG"
+        }
+    ]
+}
